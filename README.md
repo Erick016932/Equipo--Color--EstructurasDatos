@@ -1,17 +1,15 @@
 # Tricke Love
 Integrantes:
-Erick de Jesus Coxca Hernadez
-Guadalupe Michelle Mendoza Gomez
-irvig jafet machorro leon
-Daniel Hernández May
-Implementacion de codigo
-Erick de Jesus Coxca hernadez
-Videojuego desarrollado en Ren'Py y C# (.NET) con integración de las 10 estructuras de datos vistas en el curso y control de versiones colaborativo mediante Git y GitHub[cite: 2, 12].
-Formato de imágenes
- Daniel Hernández May
-Guadalupe Michelle Mendoza Gómez
-Conceto de bocetos
-irvig jafet machorro leon
+
+Erick de Jesus Coxca Hernadez:| Líder de proyecto / Arquitectura base, flujo narrativo y estructuras | Matriz 2D, Lista enlazada simple, Lista doblemente enlazada, Lista circular, `List<T>`, `Stack<T>`, `Queue<T>`, `Dictionary<K,V>`, Grafo (lista de adyacencia), Árbol binario de búsqueda | `ProyectoEquipoNaranja/Models/`, `ProyectoEquipoNaranja/Services/`, `ProyectoEquipoNaranja/Program.cs`, `script.rpy`[cite: 2, 12] |
+
+Guadalupe Michelle Mendoza Gomez:| *[Indicar estructuras asignadas]* | `ProyectoEquipoNaranja/Models/...` |
+
+irvig jafet machorro leon:| *[Ej. Rutas, diálogos y pruebas]* | *[Indicar estructuras asignadas]* | `ProyectoEquipoNaranja/Services/...` |
+
+Daniel Hernández May: | *[Implementador de imagenes]* |
+
+
 1. **Arreglo o Matriz 2D (`char[,]`)**
    * **Para qué sirve:** Representa la cuadrícula del mapa/escenario del juego (cafetería, oficina y zonas interactivas).
    * **Dónde se utiliza:** `ProyectoEquipoNaranja/Services/MapaMatrizService.cs`[cite: 2, 9].
